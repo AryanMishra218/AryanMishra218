@@ -14,7 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hi there, I'm Aryan Mishra 👋
 
 🎓 Computer Science Student | 💻 Aspiring Software Engineer | 🤖 ML Enthusiast  
 
